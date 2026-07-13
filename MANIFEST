@@ -1,0 +1,14 @@
+lib/DBIx/Class/JSONB.pm
+lib/DBIx/Class/ResultSet/JSONB.pm
+Changes
+LICENSE
+Makefile.PL
+MANIFEST
+MANIFEST.SKIP
+README
+t/00-load.t
+t/01-sqlite.t
+t/02-mysql.t
+t/03-pg.t
+t/manifest.t
+t/pod.t
