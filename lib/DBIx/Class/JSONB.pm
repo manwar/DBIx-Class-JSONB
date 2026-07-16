@@ -73,6 +73,8 @@ C<'sqlite'>. Defaults to C<'pg'> if left undefined.
 
 =back
 
+=cut
+
 sub register_column {
     my ($self, $column, $info) = @_;
 
